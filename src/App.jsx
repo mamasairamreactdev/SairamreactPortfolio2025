@@ -1,11 +1,11 @@
 import { useState, useEffect } from 'react'
-import Hero from './components/Hero'
-import About from './components/About'
-import Education from './components/Education'
-import Skills from './components/Skills'
-import Projects from './components/Projects'
-import Contact from './components/Contact'
-import Footer from './components/Footer'
+import Hero from './components/hero'
+import About from './components/about'
+import Education from './components/education'
+import Skills from './components/skills'
+import Projects from './components/projects'
+import Contact from './components/contact'
+import Footer from './components/footer'
 import ThemeToggle from './components/ThemeToggle'
 
 export default function App() {
@@ -28,7 +28,6 @@ export default function App() {
     <div className={pageClasses}>
       <header className="sticky top-0 z-40 bg-slate-900/60 dark:bg-white/10 backdrop-blur border-b border-slate-800 dark:border-slate-200/5">
         <div className="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
-          
           {/* Logo */}
           <div className="text-lg font-bold">Mamasairam Mukku</div>
 
@@ -50,14 +49,16 @@ export default function App() {
               <a
                 href="https://www.linkedin.com/in/sairam-mukku-a72b25388"
                 target="_blank"
+                rel="noreferrer"
                 className="text-indigo-400 hover:underline"
               >
                 LinkedIn
               </a>
 
               <a
-                href="https://github.com/mamasairamreactdev/SairamDigitalPortfolio"
+                href="https://github.com/mamasairamreactdev/sairamreactportfolio2025"
                 target="_blank"
+                rel="noreferrer"
                 className="text-indigo-400 hover:underline"
               >
                 GitHub
@@ -66,7 +67,6 @@ export default function App() {
 
             {/* Theme Toggle */}
             <ThemeToggle theme={theme} setTheme={setTheme} />
-
           </div>
         </div>
       </header>
